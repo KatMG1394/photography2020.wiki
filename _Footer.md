@@ -1,1 +1,0 @@
-![](https://github.com/KatMG1394/photography2020.git)
